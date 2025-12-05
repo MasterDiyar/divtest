@@ -1,0 +1,37 @@
+[gd_scene load_steps=7 format=3 uid="uid://swdjnr88dd00"]
+
+[ext_resource type="Texture2D" uid="uid://ccqugjl657wtl" path="res://assets/firstmap.png" id="1_iywne"]
+[ext_resource type="PackedScene" uid="uid://dw7ee0bpqeo15" path="res://scenes/map.tscn" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://cgo7kl8cvj836" path="res://scenes/camera.tscn" id="2_yqjtg"]
+[ext_resource type="Texture2D" uid="uid://b88se6ijgr4wf" path="res://icon.svg" id="3_lnu2h"]
+[ext_resource type="PackedScene" uid="uid://248u58uakq2l" path="res://scenes/division.tscn" id="4_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://b4blirno8o13l" path="res://scenes/HealCircle.tscn" id="6_p57ef"]
+
+[node name="game" type="Node2D"]
+
+[node name="Firstmap" type="Sprite2D" parent="."]
+texture_filter = 3
+position = Vector2(257, 254)
+scale = Vector2(4, 4)
+texture = ExtResource("1_iywne")
+
+[node name="map" parent="." instance=ExtResource("1_uwrxv")]
+
+[node name="camera" parent="." instance=ExtResource("2_yqjtg")]
+zoom = Vector2(3, 3)
+limit_enabled = false
+Speed = 400.0
+
+[node name="Icon" type="Sprite2D" parent="."]
+position = Vector2(-304, 231)
+texture = ExtResource("3_lnu2h")
+
+[node name="Division" parent="." instance=ExtResource("4_lbhrr")]
+position = Vector2(182.11304, 114.83716)
+
+[node name="Division2" parent="." instance=ExtResource("4_lbhrr")]
+position = Vector2(243.08904, 113.75124)
+UserNum = 2
+
+[node name="HC" parent="." instance=ExtResource("6_p57ef")]
+position = Vector2(147, 168)

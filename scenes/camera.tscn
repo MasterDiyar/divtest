@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cgo7kl8cvj836"]
+
+[ext_resource type="Script" uid="uid://b80b3fadg04km" path="res://scripts/Camera.cs" id="1_cvpoc"]
+
+[node name="camera" type="Camera2D"]
+script = ExtResource("1_cvpoc")

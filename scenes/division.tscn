@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://248u58uakq2l"]
+
+[ext_resource type="Texture2D" uid="uid://cj1haocrsnuft" path="res://assets/division.png" id="1_0dqr0"]
+[ext_resource type="Script" uid="uid://bbuhm6h7h888x" path="res://scripts/Division.cs" id="2_rjmw5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0dqr0"]
+radius = 12.0
+
+[node name="Division" type="Sprite2D"]
+texture_filter = 3
+texture = ExtResource("1_0dqr0")
+script = ExtResource("2_rjmw5")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_0dqr0")
+
+[node name="Line2D" type="Line2D" parent="."]
+points = PackedVector2Array(-5, -6, 5, -6)
+width = 1.0
+default_color = Color(1, 0, 0, 1)
+
+[node name="Timer" type="Timer" parent="."]

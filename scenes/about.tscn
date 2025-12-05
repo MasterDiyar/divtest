@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://dhrmetnm85oxa"]
+
+[node name="About" type="CanvasLayer"]
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="Division Info" type="ColorRect" parent="Control"]
+layout_direction = 2
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -153.0
+offset_right = 500.0
+grow_vertical = 0
+color = Color(0.40832946, 0.40832946, 0.40832946, 1)
+
+[node name="Button" type="Button" parent="Control/Division Info"]
+layout_direction = 2
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 72.0
+offset_bottom = 72.0
+
+[node name="Button2" type="Button" parent="Control/Division Info"]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 8.0
+offset_right = 144.0
+offset_bottom = 72.0
+
+[node name="Button3" type="Button" parent="Control/Division Info"]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 8.0
+offset_right = 216.0
+offset_bottom = 72.0
+
+[node name="Button4" type="Button" parent="Control/Division Info"]
+layout_mode = 0
+offset_left = 224.0
+offset_top = 8.0
+offset_right = 288.0
+offset_bottom = 72.0
+
+[node name="Button5" type="Button" parent="Control/Division Info"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 76.0
+offset_right = 72.0
+offset_bottom = 140.0
+
+[node name="Button6" type="Button" parent="Control/Division Info"]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 76.0
+offset_right = 144.0
+offset_bottom = 140.0
+
+[node name="Button7" type="Button" parent="Control/Division Info"]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 76.0
+offset_right = 216.0
+offset_bottom = 140.0
+
+[node name="Button8" type="Button" parent="Control/Division Info"]
+layout_mode = 0
+offset_left = 224.0
+offset_top = 76.0
+offset_right = 288.0
+offset_bottom = 140.0
+
+[node name="Label" type="Label" parent="Control/Division Info"]
+layout_mode = 0
+offset_left = 297.8934
+offset_right = 499.0
+offset_bottom = 145.0
+text = "About Division:
+Overal defence:
+Overall attack:
+Radius:
+Speed:"
+
+[node name="ColorRect" type="ColorRect" parent="Control"]
+layout_mode = 0
+offset_right = 521.0
+offset_bottom = 69.0
+color = Color(0.40832946, 0.40832946, 0.40832946, 1)
+
+[node name="Button" type="Button" parent="Control/ColorRect"]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 10.0
+offset_right = 108.0
+offset_bottom = 55.0
+text = "Tree"

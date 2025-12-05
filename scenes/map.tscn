@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://dw7ee0bpqeo15"]
+
+[ext_resource type="Script" uid="uid://kp45q51a1s5c" path="res://scripts/Map.cs" id="1_paxxb"]
+[ext_resource type="Texture2D" uid="uid://ccqugjl657wtl" path="res://assets/firstmap.png" id="2_gldc4"]
+
+[node name="map" type="Node2D"]
+script = ExtResource("1_paxxb")
+texture = ExtResource("2_gldc4")
+cellSize = 4

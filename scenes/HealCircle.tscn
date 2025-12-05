@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://b4blirno8o13l"]
+
+[ext_resource type="Script" uid="uid://bxy85pwp3ac86" path="res://scripts/HealCircle.cs" id="1_71qg4"]
+[ext_resource type="Texture2D" uid="uid://dquxv74qeb518" path="res://assets/healcircle.png" id="2_276uc"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3x4gd"]
+radius = 33.01515
+
+[node name="HC" type="Area2D"]
+script = ExtResource("1_71qg4")
+
+[node name="Healcircle" type="Sprite2D" parent="."]
+texture_filter = 3
+texture = ExtResource("2_276uc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_3x4gd")
+
+[node name="Timer" type="Timer" parent="."]
